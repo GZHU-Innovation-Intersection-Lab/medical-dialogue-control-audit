@@ -1,0 +1,49 @@
+{
+  "artifact": "lexical_prior_composite_boundary_20260501",
+  "evidence_tier": "stable-main-scope boundary-audit evidence",
+  "scope": {
+    "protocol": "original frozen proxy protocol",
+    "test_rows": 55175,
+    "route_available_rows": 53039,
+    "paired_unit": "row",
+    "reconstructed_dialogue_clusters": 53843,
+    "cluster_sensitivity": "reconstructed dialogue-cluster bootstrap"
+  },
+  "metrics": {
+    "learned_controller": {
+      "question_auroc": 0.9094,
+      "stop_auroc": 0.8808,
+      "expert_prior_auc": 0.9162,
+      "ask_stop_f1": 0.8199
+    },
+    "lexical_prior_composite": {
+      "question_auroc": 0.9309,
+      "stop_auroc": 0.9056,
+      "expert_prior_auc": 0.9518,
+      "ask_stop_f1": 0.8480
+    },
+    "method_minus_comparator": {
+      "question_auroc": -0.0215,
+      "stop_auroc": -0.0248,
+      "expert_prior_auc": -0.0356,
+      "ask_stop_f1": -0.0281
+    }
+  },
+  "row_level_95ci_method_minus_comparator": {
+    "question_auroc": [-0.0236, -0.0196],
+    "stop_auroc": [-0.0270, -0.0225],
+    "expert_prior_auc": [-0.0361, -0.0350],
+    "ask_stop_f1": [-0.0303, -0.0259]
+  },
+  "reconstructed_dialogue_cluster_95ci_method_minus_comparator": {
+    "question_auroc": [-0.0232, -0.0193],
+    "stop_auroc": [-0.0268, -0.0224],
+    "expert_prior_auc": [-0.0362, -0.0349],
+    "ask_stop_f1": [-0.0302, -0.0259]
+  },
+  "claim_boundary": [
+    "negative closest-comparator evidence",
+    "not downstream diagnosis accuracy evidence",
+    "not leakage-free evidence"
+  ]
+}

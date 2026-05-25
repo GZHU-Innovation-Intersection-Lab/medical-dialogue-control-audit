@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "When Simple Controls Beat a Learned Medical-Dialogue Controller: A Negative-Boundary Audit"
+message: "During anonymous review, cite this repository as an anonymous supplemental artifact."
+type: dataset
+authors:
+  - name: "Anonymous Authors"
+date-released: "2026-05-25"
+repository-code: "https://github.com/anonymous/anonymous"
+license: "CC-BY-4.0"

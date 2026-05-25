@@ -1,0 +1,221 @@
+{
+  "offline": {
+    "dev": {
+      "path": "artifacts/budgeted_interaction_policy_train.json",
+      "split": "dev",
+      "sample_count": {
+        "train": 192950,
+        "dev": 27393
+      },
+      "metrics": {
+        "loss": 0.755663434849876,
+        "question_utility_auc": 0.9095742659008311,
+        "question_utility_macro_f1": 0.8786744750749893,
+        "stop_auc": 0.8784010986915274,
+        "stop_macro_f1": 0.7671532121934267,
+        "expert_prior_auc": 0.9162469268329356,
+        "macro_f1": 0.822913843634208,
+        "recommended_ask_threshold": 0.45000000000000007,
+        "recommended_stop_threshold": 0.45000000000000007,
+        "train_loss": 0.7167198680328888,
+        "epoch": 3
+      },
+      "budget_config": {
+        "lambda_budget": 0.15,
+        "ask_cost": 1.0,
+        "route_cost": 0.35,
+        "stop_cost": 0.0,
+        "route_prior_weight": 0.35
+      },
+      "threshold_protocol": {
+        "applied_source": "optimized_on_dev_split"
+      }
+    },
+    "test": {
+      "split": "test",
+      "sample_count": 55175,
+      "model_path": "artifacts/budgeted_interaction_policy.pt",
+      "metrics": {
+        "loss": 0.75557647831738,
+        "question_utility_auc": 0.9094225245108775,
+        "question_utility_macro_f1": 0.8766738936360158,
+        "stop_auc": 0.8808336185824902,
+        "stop_macro_f1": 0.7630620879661517,
+        "expert_prior_auc": 0.9162200838057258,
+        "macro_f1": 0.8198679908010837,
+        "recommended_ask_threshold": 0.45000000000000007,
+        "recommended_stop_threshold": 0.45000000000000007,
+        "threshold_source": "bundle_dev_fixed",
+        "oracle_ask_threshold": 0.45000000000000007,
+        "oracle_stop_threshold": 0.35,
+        "oracle_question_utility_macro_f1": 0.8766738936360158,
+        "oracle_stop_macro_f1": 0.767094305649336
+      },
+      "budget_config": {
+        "lambda_budget": 0.15,
+        "ask_cost": 1.0,
+        "route_cost": 0.35,
+        "stop_cost": 0.0,
+        "route_prior_weight": 0.35
+      },
+      "threshold_protocol": {
+        "requested_source": "bundle",
+        "applied_source": "bundle_dev_fixed",
+        "bundle_ask_threshold": 0.45000000000000007,
+        "bundle_stop_threshold": 0.45000000000000007
+      }
+    }
+  },
+  "online": [
+    {
+      "name": "simple_single_shot",
+      "result_path": "omitted_public_rerun_copy/simple_single_shot.json",
+      "cases": 1273,
+      "success_rate": 1.0,
+      "accuracy": 0.565593087195601,
+      "avg_clarification_turns": 0.0,
+      "avg_processing_time_sec": 9.648924126553892,
+      "avg_activated_experts": 1.0,
+      "avg_question_cost": 0.0,
+      "avg_route_cost": 0.35,
+      "avg_total_budget_cost": 0.35,
+      "policy_metadata": {
+        "enabled": false,
+        "budget_config": {},
+        "threshold_config": {}
+      }
+    },
+    {
+      "name": "simple_legacy_interactive",
+      "result_path": "omitted_public_rerun_copy/simple_legacy_interactive.json",
+      "cases": 1273,
+      "success_rate": 1.0,
+      "accuracy": 0.5459544383346425,
+      "avg_clarification_turns": 0.1633935585231736,
+      "avg_processing_time_sec": 10.572948679433315,
+      "avg_activated_experts": 1.0,
+      "avg_question_cost": 0.1633935585231736,
+      "avg_route_cost": 0.35,
+      "avg_total_budget_cost": 0.5133935585231736,
+      "policy_metadata": {
+        "enabled": false,
+        "budget_config": {},
+        "threshold_config": {}
+      }
+    },
+    {
+      "name": "simple_budgeted_policy",
+      "result_path": "omitted_public_rerun_copy/simple_budgeted_policy.json",
+      "cases": 1273,
+      "success_rate": 1.0,
+      "accuracy": 0.5459544383346425,
+      "avg_clarification_turns": 0.0816967792615868,
+      "avg_processing_time_sec": 10.192966269585249,
+      "avg_activated_experts": 1.0,
+      "avg_question_cost": 0.0816967792615868,
+      "avg_route_cost": 0.35,
+      "avg_total_budget_cost": 0.4316967792615868,
+      "policy_metadata": {
+        "enabled": true,
+        "budget_config": {
+          "lambda_budget": 0.05,
+          "ask_cost": 1.0,
+          "route_cost": 0.35,
+          "stop_cost": 0.0,
+          "route_prior_weight": 0.35
+        },
+        "threshold_config": {
+          "ask_threshold": 0.45000000000000007,
+          "stop_threshold": 0.45000000000000007,
+          "route_threshold": 0.5
+        },
+        "enable_route_guidance": false,
+        "route_top_k": 3,
+        "route_min_adjusted_score": 0.0,
+        "encoder_type": "hash"
+      }
+    },
+    {
+      "name": "stronger_legacy_controller",
+      "result_path": "omitted_public_rerun_copy/stronger_legacy_controller.json",
+      "cases": 1273,
+      "success_rate": 1.0,
+      "accuracy": 0.5734485467399842,
+      "avg_clarification_turns": 0.06834249803613511,
+      "avg_processing_time_sec": 84.71286794564337,
+      "avg_activated_experts": 3.0,
+      "avg_question_cost": 0.06834249803613511,
+      "avg_route_cost": 1.0499999999999998,
+      "avg_total_budget_cost": 1.118342498036135,
+      "policy_metadata": {
+        "enabled": false,
+        "budget_config": {},
+        "threshold_config": {}
+      }
+    },
+    {
+      "name": "stronger_budgeted_policy_no_route_guidance",
+      "result_path": "omitted_public_rerun_copy/stronger_budgeted_policy_no_route_guidance.json",
+      "cases": 1273,
+      "success_rate": 1.0,
+      "accuracy": 0.5978004713275726,
+      "avg_clarification_turns": 0.04556166535742341,
+      "avg_processing_time_sec": 84.03109829011903,
+      "avg_activated_experts": 3.0,
+      "avg_question_cost": 0.04556166535742341,
+      "avg_route_cost": 1.0499999999999998,
+      "avg_total_budget_cost": 1.0955616653574234,
+      "policy_metadata": {
+        "enabled": true,
+        "budget_config": {
+          "lambda_budget": 0.2,
+          "ask_cost": 1.0,
+          "route_cost": 0.35,
+          "stop_cost": 0.0,
+          "route_prior_weight": 0.35
+        },
+        "threshold_config": {
+          "ask_threshold": 0.45000000000000007,
+          "stop_threshold": 0.45000000000000007,
+          "route_threshold": 0.5
+        },
+        "enable_route_guidance": false,
+        "route_top_k": 3,
+        "route_min_adjusted_score": 0.0,
+        "encoder_type": "hash"
+      }
+    },
+    {
+      "name": "stronger_budgeted_policy",
+      "result_path": "omitted_public_rerun_copy/stronger_budgeted_policy.json",
+      "cases": 1273,
+      "success_rate": 1.0,
+      "accuracy": 0.582089552238806,
+      "avg_clarification_turns": 0.04399057344854674,
+      "avg_processing_time_sec": 108.41259930307999,
+      "avg_activated_experts": 1.8389630793401415,
+      "avg_question_cost": 0.04399057344854674,
+      "avg_route_cost": 0.6436370777690494,
+      "avg_total_budget_cost": 0.6876276512175962,
+      "policy_metadata": {
+        "enabled": true,
+        "budget_config": {
+          "lambda_budget": 0.2,
+          "ask_cost": 1.0,
+          "route_cost": 0.35,
+          "stop_cost": 0.0,
+          "route_prior_weight": 0.35
+        },
+        "threshold_config": {
+          "ask_threshold": 0.45000000000000007,
+          "stop_threshold": 0.45000000000000007,
+          "route_threshold": 0.5
+        },
+        "enable_route_guidance": true,
+        "route_top_k": 3,
+        "route_min_adjusted_score": 0.0,
+        "encoder_type": "hash"
+      }
+    }
+  ]
+}

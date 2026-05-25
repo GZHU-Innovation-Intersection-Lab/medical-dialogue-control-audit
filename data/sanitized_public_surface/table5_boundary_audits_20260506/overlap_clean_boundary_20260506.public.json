@@ -1,0 +1,39 @@
+{
+  "artifact": "overlap_clean_boundary_20260506",
+  "evidence_tier": "stable-appendix-only / overlap-clean sensitivity evidence",
+  "clean_train_rule": {
+    "original_train_rows": 192950,
+    "clean_train_rows": 160016,
+    "removed_exact_prefix_or_action_overlap_rows": 32934
+  },
+  "simple_clean_comparator": {
+    "all_test": {
+      "rows": 55175,
+      "method": [0.9094, 0.8808, 0.9162, 0.8199],
+      "clean_comparator": [0.8937, 0.8034, 0.9496, 0.7881],
+      "direction": "mixed; prior route remains higher"
+    },
+    "no_overlap": {
+      "rows": 44700,
+      "method": [0.8864, 0.8573, 0.9189, 0.7911],
+      "clean_comparator": [0.9142, 0.8866, 0.9526, 0.8252],
+      "direction": "clean comparator wins all four columns"
+    }
+  },
+  "fixed_full_policy_clean_retrain": {
+    "all_test": {
+      "rows": 55175,
+      "metrics": [0.7916, 0.7567, 0.9051, 0.7400]
+    },
+    "no_overlap": {
+      "rows": 44700,
+      "metrics": [0.8808, 0.8517, 0.9098, 0.7882]
+    },
+    "inference_note": "descriptive sensitivity; no paired comparator CI"
+  },
+  "claim_boundary": [
+    "not leakage-free evidence",
+    "not semantic decontamination",
+    "boundary-preserving sensitivity evidence"
+  ]
+}

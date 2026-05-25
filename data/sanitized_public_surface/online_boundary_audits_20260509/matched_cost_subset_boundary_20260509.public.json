@@ -1,0 +1,33 @@
+{
+  "artifact": "matched_cost_subset_boundary_20260509",
+  "source": "sanitized summary of frozen matched-budget subset audit",
+  "evidence_tier": "auxiliary-scope post-hoc online sensitivity",
+  "scope": {
+    "unit": "case",
+    "subset": "exact_matched_total_cost",
+    "n_per_backbone": 380,
+    "cost_definition": "paper-defined protocol action-cost accounting",
+    "status": "post-hoc subset, not prospective iso-cost evaluation"
+  },
+  "comparisons": {
+    "7b_no_route_to_guided": {
+      "n": 380,
+      "delta_accuracy": -0.0053,
+      "accuracy_ci95": [-0.0395, 0.0342],
+      "delta_protocol_action_cost": 0.0,
+      "protocol_action_cost_ci95": [0.0, 0.0]
+    },
+    "14b_no_route_to_guided": {
+      "n": 380,
+      "delta_accuracy": -0.0132,
+      "accuracy_ci95": [-0.0474, 0.0184],
+      "delta_protocol_action_cost": 0.0,
+      "protocol_action_cost_ci95": [0.0, 0.0]
+    }
+  },
+  "interpretation": [
+    "the exact matched-cost subset is smaller than the full paired pool",
+    "the subset shows no positive guided benchmark-accuracy effect",
+    "this post-hoc sensitivity is not a prospective iso-cost policy-selection result"
+  ]
+}

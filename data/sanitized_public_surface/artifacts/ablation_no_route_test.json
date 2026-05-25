@@ -1,0 +1,34 @@
+{
+  "split": "test",
+  "sample_count": 55175,
+  "model_path": "artifacts/ablation_no_route_policy.pt",
+  "metrics": {
+    "loss": 0.7470479020159002,
+    "question_utility_auc": 0.9084583915388871,
+    "question_utility_macro_f1": 0.8753130815621196,
+    "stop_auc": 0.8795578002741486,
+    "stop_macro_f1": 0.7657608823737362,
+    "expert_prior_auc": 0.4901548301250887,
+    "macro_f1": 0.8205369819679279,
+    "recommended_ask_threshold": 0.35,
+    "recommended_stop_threshold": 0.4,
+    "threshold_source": "bundle_dev_fixed",
+    "oracle_ask_threshold": 0.45000000000000007,
+    "oracle_stop_threshold": 0.4,
+    "oracle_question_utility_macro_f1": 0.8757408223305524,
+    "oracle_stop_macro_f1": 0.7657608823737362
+  },
+  "budget_config": {
+    "lambda_budget": 0.15,
+    "ask_cost": 1.0,
+    "route_cost": 0.35,
+    "stop_cost": 0.0,
+    "route_prior_weight": 0.35
+  },
+  "threshold_protocol": {
+    "requested_source": "bundle",
+    "applied_source": "bundle_dev_fixed",
+    "bundle_ask_threshold": 0.35,
+    "bundle_stop_threshold": 0.4
+  }
+}

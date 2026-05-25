@@ -1,0 +1,40 @@
+{
+  "train_size": 192950,
+  "dev_size": 27393,
+  "best_epoch": 3,
+  "best_metric": 0.8984395312035305,
+  "best_metrics": {
+    "loss": 0.755663434849876,
+    "question_utility_auc": 0.9095742659008311,
+    "question_utility_macro_f1": 0.8786744750749893,
+    "stop_auc": 0.8784010986915274,
+    "stop_macro_f1": 0.7671532121934267,
+    "expert_prior_auc": 0.9162469268329356,
+    "macro_f1": 0.822913843634208,
+    "recommended_ask_threshold": 0.45000000000000007,
+    "recommended_stop_threshold": 0.45000000000000007,
+    "train_loss": 0.7167198680328888,
+    "epoch": 3
+  },
+  "output_model_path": "artifacts/budgeted_interaction_policy.pt",
+  "config": {
+    "encoder_type": "hash",
+    "encoder_model_name_or_path": null,
+    "hashing_num_buckets": 65536,
+    "hashing_embedding_dim": 256,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "num_epochs": 3,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "route_loss_weight": 0.3,
+    "budget_config": {
+      "lambda_budget": 0.15,
+      "ask_cost": 1.0,
+      "route_cost": 0.35,
+      "stop_cost": 0.0,
+      "route_prior_weight": 0.35
+    }
+  }
+}

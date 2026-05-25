@@ -1,0 +1,479 @@
+{
+  "split": "test",
+  "sample_count": 55175,
+  "model_path": "[internal path omitted]",
+  "thresholds": {
+    "ask": 0.45000000000000007,
+    "stop": 0.45000000000000007
+  },
+  "global_metrics": {
+    "question_utility_auc": 0.9094225346339933,
+    "stop_auc": 0.8808336631241998,
+    "question_utility_macro_f1": 0.8766738936360158,
+    "stop_macro_f1": 0.7630620879661517,
+    "macro_f1": 0.8198679908010837,
+    "expert_prior_auc": 0.9162200837808693
+  },
+  "top_invalid_reasons": [
+    {
+      "invalid_reason": "文本6无效：最后发言者为患者",
+      "count": 5473
+    },
+    {
+      "invalid_reason": "文本6无效：总字数不足70字",
+      "count": 4586
+    },
+    {
+      "invalid_reason": "文本6无效：; 提取的文本6内容为空; 总字数不足70字",
+      "count": 3214
+    },
+    {
+      "invalid_reason": "文本6无效：对话中包含非医生或患者的发言",
+      "count": 3161
+    },
+    {
+      "invalid_reason": "文本6无效：包含无效关键词",
+      "count": 2937
+    },
+    {
+      "invalid_reason": "文本6无效：对话中包含非医生或患者的发言; 总字数不足70字",
+      "count": 2042
+    },
+    {
+      "invalid_reason": "总字数不足70字",
+      "count": 950
+    },
+    {
+      "invalid_reason": "文本6无效：总字数不足70字; 总字数不足70字",
+      "count": 885
+    }
+  ],
+  "groups": {
+    "normalized_department": [
+      {
+        "group_value": "妇科",
+        "sample_count": 8057,
+        "ask_positive_rate": 0.6406851185304704,
+        "stop_positive_rate": 0.3593148814695296,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.9321633312120793,
+        "stop_auc": 0.9118320475321517,
+        "question_utility_macro_f1": 0.9121170553269319,
+        "stop_macro_f1": 0.8083114938225384,
+        "macro_f1": 0.8602142745747352,
+        "expert_prior_auc": 0.9301158210924938
+      },
+      {
+        "group_value": "儿科",
+        "sample_count": 7162,
+        "ask_positive_rate": 0.6157497905612958,
+        "stop_positive_rate": 0.38425020943870425,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.895904689395138,
+        "stop_auc": 0.875438600827928,
+        "question_utility_macro_f1": 0.8827785817655571,
+        "stop_macro_f1": 0.7570289550986152,
+        "macro_f1": 0.8199037684320862,
+        "expert_prior_auc": 0.9306453774237209
+      },
+      {
+        "group_value": "眼科",
+        "sample_count": 6839,
+        "ask_positive_rate": 0.5550519081737096,
+        "stop_positive_rate": 0.4449480918262904,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.8598610035227423,
+        "stop_auc": 0.8083622364652485,
+        "question_utility_macro_f1": 0.827291618563842,
+        "stop_macro_f1": 0.6822818284850775,
+        "macro_f1": 0.7547867235244597,
+        "expert_prior_auc": 0.935648355219203
+      },
+      {
+        "group_value": "口腔科",
+        "sample_count": 6823,
+        "ask_positive_rate": 0.5943133518979921,
+        "stop_positive_rate": 0.40568664810200794,
+        "route_available_rate": 0.9714201963945479,
+        "question_utility_auc": 0.8171830787652438,
+        "stop_auc": 0.7674139629943765,
+        "question_utility_macro_f1": 0.8305372690592483,
+        "stop_macro_f1": 0.5782792665726375,
+        "macro_f1": 0.7044082678159429,
+        "expert_prior_auc": 0.8965566590763503
+      },
+      {
+        "group_value": "耳鼻喉",
+        "sample_count": 6695,
+        "ask_positive_rate": 0.6195668409260642,
+        "stop_positive_rate": 0.38043315907393577,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.8896509838753706,
+        "stop_auc": 0.8596414883318019,
+        "question_utility_macro_f1": 0.8811848601206802,
+        "stop_macro_f1": 0.7183580387685291,
+        "macro_f1": 0.7997714494446047,
+        "expert_prior_auc": 0.9453246829014433
+      },
+      {
+        "group_value": "骨科",
+        "sample_count": 6663,
+        "ask_positive_rate": 0.5908749812396819,
+        "stop_positive_rate": 0.40912501876031815,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.9076196611674221,
+        "stop_auc": 0.8705477465980611,
+        "question_utility_macro_f1": 0.8701253882434142,
+        "stop_macro_f1": 0.727740828148466,
+        "macro_f1": 0.7989331081959401,
+        "expert_prior_auc": 0.9128169867776038
+      },
+      {
+        "group_value": "肿瘤科",
+        "sample_count": 5313,
+        "ask_positive_rate": 0.600978731413514,
+        "stop_positive_rate": 0.39902126858648596,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.8456831423692157,
+        "stop_auc": 0.8031986243492545,
+        "question_utility_macro_f1": 0.8457174484571744,
+        "stop_macro_f1": 0.6468060727585219,
+        "macro_f1": 0.7462617606078481,
+        "expert_prior_auc": 0.8883087863075421
+      },
+      {
+        "group_value": "在线问诊2",
+        "sample_count": 3640,
+        "ask_positive_rate": 0.10384615384615385,
+        "stop_positive_rate": 0.8961538461538462,
+        "route_available_rate": 0.4675824175824176,
+        "question_utility_auc": 0.9990332804557207,
+        "stop_auc": 0.9915428260002142,
+        "question_utility_macro_f1": 0.9672346002621232,
+        "stop_macro_f1": 0.9957068383931309,
+        "macro_f1": 0.9814707193276271,
+        "expert_prior_auc": 0.775318606942535
+      },
+      {
+        "group_value": "在线问诊",
+        "sample_count": 2100,
+        "ask_positive_rate": 0.7004761904761905,
+        "stop_positive_rate": 0.2995238095238095,
+        "route_available_rate": 0.9985714285714286,
+        "question_utility_auc": 0.9737954453834007,
+        "stop_auc": 0.9594518940102176,
+        "question_utility_macro_f1": 0.9680886798790729,
+        "stop_macro_f1": 0.8996815286624203,
+        "macro_f1": 0.9338851042707466,
+        "expert_prior_auc": 0.8218391240082882
+      },
+      {
+        "group_value": "皮肤性病",
+        "sample_count": 1883,
+        "ask_positive_rate": 0.8130642591609134,
+        "stop_positive_rate": 0.18693574083908657,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.9697779971498129,
+        "stop_auc": 0.9524662653642895,
+        "question_utility_macro_f1": 0.9777777777777777,
+        "stop_macro_f1": 0.8781204111600588,
+        "macro_f1": 0.9279490944689183,
+        "expert_prior_auc": 0.9343700442886402
+      }
+    ],
+    "source_bucket": [
+      {
+        "group_value": "三甲医院",
+        "sample_count": 40649,
+        "ask_positive_rate": 0.5566188590125218,
+        "stop_positive_rate": 0.44338114098747816,
+        "route_available_rate": 0.9564564933946714,
+        "question_utility_auc": 0.9077947627141664,
+        "stop_auc": 0.878364612030968,
+        "question_utility_macro_f1": 0.866733186988625,
+        "stop_macro_f1": 0.7669130366409813,
+        "macro_f1": 0.8168231118148032,
+        "expert_prior_auc": 0.919136412337601
+      },
+      {
+        "group_value": "未知医院",
+        "sample_count": 7093,
+        "ask_positive_rate": 0.640631608628225,
+        "stop_positive_rate": 0.359368391371775,
+        "route_available_rate": 0.9619343014239391,
+        "question_utility_auc": 0.8915238439266435,
+        "stop_auc": 0.8589445719530997,
+        "question_utility_macro_f1": 0.8857114288571143,
+        "stop_macro_f1": 0.7054136395594094,
+        "macro_f1": 0.7955625342082618,
+        "expert_prior_auc": 0.920470425525784
+      },
+      {
+        "group_value": "updated",
+        "sample_count": 6599,
+        "ask_positive_rate": 0.6773753599030156,
+        "stop_positive_rate": 0.3226246400969844,
+        "route_available_rate": 0.993938475526595,
+        "question_utility_auc": 0.9342484156681514,
+        "stop_auc": 0.913959090560419,
+        "question_utility_macro_f1": 0.9199915558370276,
+        "stop_macro_f1": 0.7894060169709437,
+        "macro_f1": 0.8546987864039857,
+        "expert_prior_auc": 0.8964118043874705
+      },
+      {
+        "group_value": "非三甲医院",
+        "sample_count": 834,
+        "ask_positive_rate": 0.5287769784172662,
+        "stop_positive_rate": 0.4712230215827338,
+        "route_available_rate": 0.9328537170263789,
+        "question_utility_auc": 0.9071737261486443,
+        "stop_auc": 0.8908131530814192,
+        "question_utility_macro_f1": 0.8739837398373984,
+        "stop_macro_f1": 0.7931526390870185,
+        "macro_f1": 0.8335681894622085,
+        "expert_prior_auc": 0.8967862436081839
+      }
+    ],
+    "consultation_type": [
+      {
+        "group_value": "文本问诊",
+        "sample_count": 20680,
+        "ask_positive_rate": 0.733220502901354,
+        "stop_positive_rate": 0.266779497098646,
+        "route_available_rate": 0.9650870406189556,
+        "question_utility_auc": 0.8528676975739828,
+        "stop_auc": 0.804191031680857,
+        "question_utility_macro_f1": 0.8986072593179533,
+        "stop_macro_f1": 0.5787620670073822,
+        "macro_f1": 0.7386846631626678,
+        "expert_prior_auc": 0.9190583159367757
+      },
+      {
+        "group_value": "图片诊断",
+        "sample_count": 17077,
+        "ask_positive_rate": 0.6977806406277449,
+        "stop_positive_rate": 0.3022193593722551,
+        "route_available_rate": 0.9755811910757158,
+        "question_utility_auc": 0.8269896801995548,
+        "stop_auc": 0.7799805884620621,
+        "question_utility_macro_f1": 0.8693909953502438,
+        "stop_macro_f1": 0.5166624906038587,
+        "macro_f1": 0.6930267429770512,
+        "expert_prior_auc": 0.9212862628274411
+      },
+      {
+        "group_value": "电话问诊",
+        "sample_count": 15376,
+        "ask_positive_rate": 0.25253642039542146,
+        "stop_positive_rate": 0.7474635796045785,
+        "route_available_rate": 0.9391909469302809,
+        "question_utility_auc": 0.9701291041032511,
+        "stop_auc": 0.9558637949996502,
+        "question_utility_macro_f1": 0.8225019848020869,
+        "stop_macro_f1": 0.925755939524838,
+        "macro_f1": 0.8741289621634625,
+        "expert_prior_auc": 0.9054626044516595
+      },
+      {
+        "group_value": "视频问诊",
+        "sample_count": 2042,
+        "ask_positive_rate": 0.5479921645445641,
+        "stop_positive_rate": 0.4520078354554358,
+        "route_available_rate": 0.9696376101860921,
+        "question_utility_auc": 0.9031773648697713,
+        "stop_auc": 0.8798184030974878,
+        "question_utility_macro_f1": 0.8567980691874497,
+        "stop_macro_f1": 0.7471054235222425,
+        "macro_f1": 0.8019517463548461,
+        "expert_prior_auc": 0.9197778740831939
+      }
+    ],
+    "route_target_quality": [
+      {
+        "group_value": "high",
+        "sample_count": 36545,
+        "ask_positive_rate": 0.5983308250102614,
+        "stop_positive_rate": 0.4016691749897387,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.8991321596410572,
+        "stop_auc": 0.8678927593131509,
+        "question_utility_macro_f1": 0.8712427655734645,
+        "stop_macro_f1": 0.7340038351661253,
+        "macro_f1": 0.8026233003697949,
+        "expert_prior_auc": 0.9276372271283746
+      },
+      {
+        "group_value": "medium",
+        "sample_count": 8388,
+        "ask_positive_rate": 0.6835956127801621,
+        "stop_positive_rate": 0.3164043872198379,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.9173998536999124,
+        "stop_auc": 0.8952119379925242,
+        "question_utility_macro_f1": 0.922722029988466,
+        "stop_macro_f1": 0.7782409337223843,
+        "macro_f1": 0.8504814818554252,
+        "expert_prior_auc": 0.8942897521015114
+      },
+      {
+        "group_value": "low",
+        "sample_count": 8106,
+        "ask_positive_rate": 0.543301258327165,
+        "stop_positive_rate": 0.4566987416728349,
+        "route_available_rate": 1.0,
+        "question_utility_auc": 0.8823442025838699,
+        "stop_auc": 0.8472382002805758,
+        "question_utility_macro_f1": 0.8494516450648056,
+        "stop_macro_f1": 0.7248796147672553,
+        "macro_f1": 0.7871656299160305,
+        "expert_prior_auc": 0.8806572058097898
+      },
+      {
+        "group_value": "missing",
+        "sample_count": 2136,
+        "ask_positive_rate": 0.03604868913857678,
+        "stop_positive_rate": 0.9639513108614233,
+        "route_available_rate": 0.0,
+        "question_utility_auc": 0.9929545927603236,
+        "stop_auc": 0.9616003229407796,
+        "question_utility_macro_f1": 0.7525773195876289,
+        "stop_macro_f1": 0.9859985261606485,
+        "macro_f1": 0.8692879228741387,
+        "expert_prior_auc": 0.0
+      }
+    ],
+    "invalid_reason_bucket": [
+      {
+        "group_value": "<valid_or_empty>",
+        "sample_count": 31131,
+        "ask_positive_rate": 1.0,
+        "stop_positive_rate": 0.0,
+        "route_available_rate": 0.9980084160483119,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.9823810146443515,
+        "stop_macro_f1": 0.0,
+        "macro_f1": 0.49119050732217573,
+        "expert_prior_auc": 0.9186684907819809
+      },
+      {
+        "group_value": "文本6无效：最后发言者为患者",
+        "sample_count": 5473,
+        "ask_positive_rate": 0.0,
+        "stop_positive_rate": 1.0,
+        "route_available_rate": 0.9947012607345149,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.0,
+        "stop_macro_f1": 0.3422686657579888,
+        "macro_f1": 0.1711343328789944,
+        "expert_prior_auc": 0.9231061383560848
+      },
+      {
+        "group_value": "文本6无效：总字数不足70字",
+        "sample_count": 4586,
+        "ask_positive_rate": 0.0,
+        "stop_positive_rate": 1.0,
+        "route_available_rate": 0.9997819450501526,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.0,
+        "stop_macro_f1": 0.9659526493799323,
+        "macro_f1": 0.48297632468996615,
+        "expert_prior_auc": 0.908265555192385
+      },
+      {
+        "group_value": "文本6无效：; 提取的文本6内容为空; 总字数不足70字",
+        "sample_count": 3214,
+        "ask_positive_rate": 0.0,
+        "stop_positive_rate": 1.0,
+        "route_available_rate": 0.388301182327318,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.0,
+        "stop_macro_f1": 1.0,
+        "macro_f1": 0.5,
+        "expert_prior_auc": 0.7647242669210041
+      },
+      {
+        "group_value": "文本6无效：对话中包含非医生或患者的发言",
+        "sample_count": 3161,
+        "ask_positive_rate": 0.0,
+        "stop_positive_rate": 1.0,
+        "route_available_rate": 0.9914583992407466,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.0,
+        "stop_macro_f1": 0.8530478955007257,
+        "macro_f1": 0.42652394775036284,
+        "expert_prior_auc": 0.9185052668170876
+      },
+      {
+        "group_value": "文本6无效：包含无效关键词",
+        "sample_count": 2937,
+        "ask_positive_rate": 0.0,
+        "stop_positive_rate": 1.0,
+        "route_available_rate": 0.993190330268982,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.0,
+        "stop_macro_f1": 0.6256434253626579,
+        "macro_f1": 0.31282171268132897,
+        "expert_prior_auc": 0.9270779263146596
+      },
+      {
+        "group_value": "文本6无效：对话中包含非医生或患者的发言; 总字数不足70字",
+        "sample_count": 2042,
+        "ask_positive_rate": 0.0,
+        "stop_positive_rate": 1.0,
+        "route_available_rate": 0.9970617042115573,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.0,
+        "stop_macro_f1": 0.9565661727133368,
+        "macro_f1": 0.4782830863566684,
+        "expert_prior_auc": 0.9095452440446339
+      },
+      {
+        "group_value": "总字数不足70字",
+        "sample_count": 950,
+        "ask_positive_rate": 1.0,
+        "stop_positive_rate": 0.0,
+        "route_available_rate": 0.9842105263157894,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.9617486338797814,
+        "stop_macro_f1": 0.0,
+        "macro_f1": 0.4808743169398907,
+        "expert_prior_auc": 0.9291156755681799
+      },
+      {
+        "group_value": "文本6无效：总字数不足70字; 总字数不足70字",
+        "sample_count": 885,
+        "ask_positive_rate": 0.0,
+        "stop_positive_rate": 1.0,
+        "route_available_rate": 0.9943502824858758,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.0,
+        "stop_macro_f1": 0.9815880322209436,
+        "macro_f1": 0.4907940161104718,
+        "expert_prior_auc": 0.9015542969004202
+      },
+      {
+        "group_value": "<other_invalid>",
+        "sample_count": 796,
+        "ask_positive_rate": 0.0,
+        "stop_positive_rate": 1.0,
+        "route_available_rate": 0.9937185929648241,
+        "question_utility_auc": 0.0,
+        "stop_auc": 0.0,
+        "question_utility_macro_f1": 0.0,
+        "stop_macro_f1": 0.741501976284585,
+        "macro_f1": 0.3707509881422925,
+        "expert_prior_auc": 0.9199908892829177
+      }
+    ]
+  }
+}

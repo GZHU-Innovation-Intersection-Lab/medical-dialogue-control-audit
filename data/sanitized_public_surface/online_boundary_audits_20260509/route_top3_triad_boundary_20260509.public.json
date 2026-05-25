@@ -1,0 +1,58 @@
+{
+  "artifact": "route_top3_triad_boundary_20260509",
+  "source": "sanitized summary of completed route-top3 triad audit",
+  "evidence_tier": "auxiliary-scope negative online route boundary",
+  "scope": {
+    "dataset": "public online benchmark conversations",
+    "records_per_arm": 1273,
+    "success_per_arm": 1273,
+    "nonempty_final_answer_per_arm": 1273,
+    "unit": "case",
+    "cost_definition": "paper-defined protocol action-cost accounting"
+  },
+  "arms": {
+    "no_route": {
+      "accuracy": 0.5962,
+      "avg_total_protocol_action_cost": 1.0940,
+      "avg_turns": 0.0440
+    },
+    "learned_guided": {
+      "accuracy": 0.5837,
+      "avg_total_protocol_action_cost": 1.0940,
+      "avg_turns": 0.0440
+    },
+    "prior_only": {
+      "accuracy": 0.5899,
+      "avg_total_protocol_action_cost": 1.0940,
+      "avg_turns": 0.0440
+    }
+  },
+  "paired_comparisons": {
+    "learned_guided_minus_prior_only": {
+      "n": 1273,
+      "delta_accuracy": -0.0063,
+      "accuracy_ci95": [-0.0267, 0.0157],
+      "delta_protocol_action_cost": 0.0,
+      "protocol_action_cost_ci95": [0.0, 0.0]
+    },
+    "learned_guided_minus_no_route": {
+      "n": 1273,
+      "delta_accuracy": -0.0126,
+      "accuracy_ci95": [-0.0346, 0.0102],
+      "delta_protocol_action_cost": 0.0,
+      "protocol_action_cost_ci95": [0.0, 0.0]
+    },
+    "prior_only_minus_no_route": {
+      "n": 1273,
+      "delta_accuracy": -0.0063,
+      "accuracy_ci95": [-0.0283, 0.0157],
+      "delta_protocol_action_cost": 0.0,
+      "protocol_action_cost_ci95": [0.0, 0.0]
+    }
+  },
+  "interpretation": [
+    "learned-guided does not outperform prior-only or no-route",
+    "all paired protocol action-cost deltas are zero",
+    "no route utility, mechanism validation, downstream utility, or accuracy superiority is established"
+  ]
+}

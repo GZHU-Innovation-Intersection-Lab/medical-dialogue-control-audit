@@ -1,0 +1,27 @@
+{
+  "artifact": "route_slice_boundary_20260506",
+  "evidence_tier": "auxiliary-scope / metadata-slice descriptive route boundary audit",
+  "scope": {
+    "test_rows": 55175,
+    "route_available_rows": 53039,
+    "unit": "row",
+    "bootstrap": false
+  },
+  "overall": {
+    "learned_route_auc": 0.9162,
+    "prior_route_auc": 0.9518,
+    "standalone_route_only_prior_auc": 0.9511,
+    "joined_mask_composite_prior_auc": 0.9518,
+    "path_distinction": "0.9511 is the standalone route-only prior baseline path; 0.9518 is the joined-mask lexical/prior-composite path value on the same route-available population through a separate diagnostic path; the values are not interchangeable and neither is a learned-route effect",
+    "delta_auc": -0.0356,
+    "learned_top3_recall": 0.5130,
+    "prior_top3_recall": 0.6593,
+    "delta_top3_recall": -0.1463
+  },
+  "reported_slice_direction": "all reported metadata slices favor prior-only route on AUC and top-3 recall",
+  "claim_boundary": [
+    "prior-dominated route evidence",
+    "not downstream route utility evidence",
+    "not mechanism validation"
+  ]
+}
